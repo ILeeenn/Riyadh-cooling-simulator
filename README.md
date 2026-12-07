@@ -4,9 +4,8 @@
 
 [النسخة العربية](README_AR.md)
 
-**Project Type:** Independent Personal Project  
 **Domain:** Artificial Intelligence, Geospatial Analytics, and Environmental Sustainability  
-**Status:** Research-Oriented Prototype  
+
 **Copyright:** All Rights Reserved
 
 ## Project Overview
