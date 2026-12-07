@@ -1,6 +1,0 @@
-streamlit
-earthengine-api
-geemap
-folium
-geopy
-groq
